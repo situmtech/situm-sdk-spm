@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SitumSDK",
-            url: "https://repo.situm.com:443/artifactory/libs-release-local/iOS/SitumSDK/3.42.4/SitumSDK.xcframework.noprotobuf.zip",
-            checksum: "38bb4c5ffc77a6b149a473bc4283f428a9403de372120fa22682165e901176a9"
+            url: "https://repo.situm.com:443/artifactory/libs-release-local/iOS/SitumSDK/3.43.0/SitumSDK.xcframework.noprotobuf.zip",
+            checksum: "a51e14844a437dc529bcbc217ed09825903175d2f70e7942a28660f5999a4822"
         ),
         .target(
               name: "SitumSDKTarget",
